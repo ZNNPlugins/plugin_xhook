@@ -1,0 +1,3 @@
+[submodule "src/external/xhook"]
+	path = src/external/xhook
+	url = https://github.com/iqiyi/xHook.git

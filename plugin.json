@@ -1,0 +1,15 @@
+{
+  "id": "xhook",
+  "name": "xHook",
+  "abis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86_64",
+    "x86",
+    "armeabi"
+  ],
+  "kinds": [
+    "plt"
+  ],
+  "backendAbi": 4
+}
